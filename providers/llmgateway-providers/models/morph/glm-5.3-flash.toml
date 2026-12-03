@@ -1,16 +1,18 @@
 schema = 2
-base_model = "alibaba/qwen3.5-397b-a17b"
-name = "Qwen3.5 397B A17B (NovitaAI)"
+base_model = "zhipuai/glm-5.3-flash"
+name = "GLM-5.3 Flash (morph)"
 
 [capabilities]
 reasoning = { supported = true, effort = ["none", "minimal", "low", "medium", "high", "xhigh", "max"] }
 structured_output = false
 
 [limit]
-output = 64_000
+context = 945_000
+output = 943_717
 
 [cost.text.input]
-price = 0.6
+price = 0.18
+cache = { read = 0.036 }
 
 [cost.text.output]
-price = 3.6
+price = 0.6
